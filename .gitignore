@@ -1,0 +1,28 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.idea/
+.vscode/
+*.swp
+*~
+
+# Cache
+.cache/
+__pycache__/
+*.pyc
+
+# Backups
+*.bak
+*.backup
+
+# Local overrides
+local.conf
+*.local
+.env
+
+# Temp
+tmp/
+*.tmp
